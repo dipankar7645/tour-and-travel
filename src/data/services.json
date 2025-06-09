@@ -1,0 +1,379 @@
+[
+  {
+    "id": 1,
+    "image": "/images/nepal-bhutan.jpg",
+    "title": "Nepal and Bhutan Tour",
+    "description": "Explore the enchanting beauty of Nepal and Bhutan, offering breathtaking landscapes, rich culture, ancient temples, and serene Himalayan experiences.",
+    "details": {
+      "keyBenefits": [
+        {
+          "feature": "Kathmandu Valley, Nepal",
+          "description": "Visit UNESCO World Heritage Sites like Pashupatinath Temple, Boudhanath Stupa, and Swayambhunath (Monkey Temple)."
+        },
+        {
+          "feature": "Pokhara, Nepal",
+          "description": "Enjoy stunning views of the Annapurna Range, boat rides on Phewa Lake, and the adventure of Sarangkot sunrise."
+        },
+        {
+          "feature": "Chitwan National Park, Nepal",
+          "description": "Encounter rare wildlife, including Bengal tigers, rhinos, and elephants on a jungle safari."
+        },
+        {
+          "feature": "Bhaktapur & Patan, Nepal",
+          "description": "Immerse yourself in Newari architecture, local crafts, and historic Durbar Squares."
+        },
+        {
+          "feature": "Paro, Bhutan",
+          "description": "Hike to the iconic Tiger’s Nest Monastery (Taktsang), perched on a cliff at 3,120 meters."
+        },
+        {
+          "feature": "Thimphu, Bhutan",
+          "description": "Discover Bhutan’s capital with attractions like Buddha Dordenma, Memorial Chorten, and the National Library."
+        },
+        {
+          "feature": "Punakha, Bhutan",
+          "description": "Explore the scenic Punakha Dzong, known as the 'Palace of Great Happiness'."
+        },
+        {
+          "feature": "Traditional Bhutanese Culture",
+          "description": "Experience masked dance festivals, traditional Bhutanese hot stone baths, and Bhutanese cuisine."
+        },
+        {
+          "feature": "Scenic Himalayan Landscapes",
+          "description": "Witness Mount Everest, Mount Kanchenjunga, and other snow-capped peaks during the journey."
+        }
+      ]
+    },
+    "rating": 5
+  },
+
+  {
+    "id": 2,
+    "image": "/images/india-tour.jpg",
+    "title": "India Tour Packages",
+    "description": "Discover India with diverse tour packages featuring iconic landmarks, cultural heritage, vibrant festivals, pristine beaches, and majestic hill stations.",
+    "details": {
+      "keyBenefits": [
+        {
+          "feature": "Golden Triangle Tour",
+          "description": "Explore UNESCO heritage sites, the Taj Mahal, vibrant bazaars, and majestic palaces in Delhi, Agra, and Jaipur."
+        },
+        {
+          "feature": "Rajasthan Royal Heritage Tour",
+          "description": "Visit Jaipur, Udaipur, Jodhpur, and Jaisalmer to experience forts, havelis, and desert safaris."
+        },
+        {
+          "feature": "Himalayan Adventure & Spiritual Tour",
+          "description": "Trek in Himachal, Uttarakhand, and Ladakh or seek spiritual peace at Rishikesh, Dharamshala, and Amritsar."
+        },
+        {
+          "feature": "South India Temple & Beach Tour",
+          "description": "Visit Mahabalipuram, Madurai, and Rameswaram; relax at the beaches of Goa and Kerala."
+        },
+        {
+          "feature": "Kerala Backwaters & Ayurveda Tour",
+          "description": "Enjoy houseboat stays in Alleppey, the Munnar tea plantations, and Ayurvedic wellness retreats."
+        },
+        {
+          "feature": "Wildlife & Nature Tour",
+          "description": "Safari adventures in Jim Corbett, Ranthambore, Sundarbans, Kaziranga, Periyar, and Gir National Park."
+        },
+        {
+          "feature": "Spiritual & Pilgrimage Tour",
+          "description": "Visit Varanasi, Haridwar, Rameswaram, Tirupati, Puri, and Kedarnath-Badrinath for divine blessings."
+        },
+        {
+          "feature": "Northeast India Tour",
+          "description": "Discover the unexplored beauty of Meghalaya, Assam, Sikkim, and Arunachal Pradesh with scenic valleys and Buddhist monasteries."
+        },
+        {
+          "feature": "Luxury Train Journeys",
+          "description": "Travel like royalty with The Palace on Wheels, The Deccan Odyssey, and Maharajas' Express."
+        },
+        {
+          "feature": "Festivals & Cultural Experiences",
+          "description": "Witness Diwali, Holi, Durga Puja, Pushkar Camel Fair, and Kumbh Mela in their grandeur."
+        }
+      ]
+    },
+    "rating": 5
+  },
+
+  {
+    "id": 3,
+    "image": "/images/hotel-booking.jpg",
+    "title": "Hotel Booking",
+    "description": "Easily book hotels worldwide with great deals, luxurious amenities, flexible options, and personalized service for a seamless travel experience.Booking a hotel is no longer just about finding a place to stay; it's about choosing the perfect accommodation that meets your needs—whether for leisure, business, or a long-term stay. Modern hotel booking services offer luxurious experiences, budget-friendly stays, flexible options, and personalized services that cater to different traveler preferences. Whether you are booking a five-star resort, a cozy homestay, a serviced apartment, or a boutique hotel, there are customized options to ensure a seamless, hassle-free experience.",
+    "details": {
+      "keyBenefits": [
+        {
+          "feature": "Global Hotel Network",
+          "description": "Access millions of hotels worldwide, from luxury chains to budget accommodations."
+        },
+        {
+          "feature": "Best Price Guarantee",
+          "description": "Compare rates across multiple platforms and get exclusive discounts."
+        },
+        {
+          "feature": "Flexible Booking Options",
+          "description": "Choose from pay now, pay later, or free cancellation for hassle-free changes."
+        },
+        {
+          "feature": "Personalized Stays",
+          "description": "Book hotels that offer customized service, including pet-friendly rooms and honeymoon packages."
+        },
+        {
+          "feature": "Luxury & Comfort",
+          "description": "Stay in premium suites, beach resorts, spa retreats, and villas for a world-class experience."
+        },
+        {
+          "feature": "Budget & Economy Stays",
+          "description": "Find affordable accommodations including hostels, motels, and guesthouses without compromising quality."
+        },
+        {
+          "feature": "Business Travel & Corporate Hotels",
+          "description": "Book executive suites with conference rooms, Wi-Fi, and workspaces for professional trips."
+        },
+        {
+          "feature": "Serviced Apartments & Long Stays",
+          "description": "ideal for expats, students, and long-term visitors, offering home-like comfort."
+        },
+        {
+          "feature": "Easy Upgrades & Loyalty Programs",
+          "description": "Earn reward points, free upgrades, and complimentary perks with frequent bookings."
+        },
+        {
+          "feature": "24/7 Customer Support",
+          "description": "Assistance available for booking modifications, special requests, and cancellations."
+        },
+        {
+          "feature": "Secure & Multiple Payment Options",
+          "description": "Pay via credit/debit cards, UPI, digital wallets, and net banking with secure transactions."
+        },
+        {
+          "feature": "Additional Perks & Amenities",
+          "description": "Enjoy free breakfast, swimming pools, fitness centers, spas, and concierge services."
+        }
+      ]
+    },
+    "rating": 5
+  },
+  {
+    "id": 4,
+    "image": "/images/taxi.jpg",
+    "title": "Pre-Paid Cab Arrangement",
+    "description": "Pre-paid cab arrangements ensure reliable transportation with upfront fares, professional drivers, and convenient bookings for stress-free travel experiences.Whether you need an airport transfer, city commute, intercity ride, or business trip, pre-paid taxi services offer transparent pricing, professional drivers, and seamless booking options. By eliminating the need for last-minute fare negotiations or waiting for a ride, pre-paid cabs provide convenience, safety, and efficiency for travelers.",
+    "details": {
+      "keyBenefits": [
+        {
+          "feature": "Fixed Pricing & No Hidden Charges",
+          "description": "Get a pre-confirmed fare before your ride; no surge pricing or fare hikes."
+        },
+        {
+          "feature": "Instant & Easy Booking",
+          "description": "Reserve your cab online, via mobile apps, or at pre-paid taxi counters."
+        },
+        {
+          "feature": "24/7 Availability",
+          "description": "Book a cab anytime for day or night travel, ensuring smooth airport transfers, railway pickups, and local rides."
+        },
+        {
+          "feature": "Verified & Professional Drivers",
+          "description": "Licensed, experienced, and background-checked drivers for a safe and comfortable journey."
+        },
+        {
+          "feature": "Multiple Vehicle Options",
+          "description": "Choose from sedans, SUVs, luxury cars, minibusses, and shared cabs based on your travel needs."
+        },
+        {
+          "feature": "GPS Tracking & Live Ride Monitoring",
+          "description": "Track your cabs real-time location and estimated arrival time for added security."
+        },
+        {
+          "feature": "Flexible Payment Options",
+          "description": "Pay via cash, cards, UPI, digital wallets, or net banking securely."
+        },
+        {
+          "feature": "Reliable for Airport Transfers",
+          "description": "Pre-scheduled pick-ups and drop-offs to avoid last-minute delays."
+        },
+        {
+          "feature": "Business & Corporate Travel",
+          "description": "Dedicated service for business professionals, offering executive rides, premium chauffeur services, and corporate billing."
+        },
+        {
+          "feature": "Safe & Secure Rides",
+          "description": "Emergency support, in-app safety features, and contactless payment options for a smooth experience."
+        },
+        {
+          "feature": "Car Rentals for Outstation Trips",
+          "description": "Rent cabs for single-day or multi-day outstation trips with reliable pricing."
+        },
+        {
+          "feature": "Women-Friendly Service",
+          "description": "Some providers offer female drivers or women-friendly cabs for extra safety."
+        },
+        {
+          "feature": "Eco-Friendly Ride Options",
+          "description": "Opt for electric vehicles (EVs) and hybrid cabs for a sustainable travel option."
+        }
+      ]
+    },
+    "rating": 5
+  },
+
+  {
+    "id": 5,
+    "image": "/images/air-ticket.jpg",
+    "title": "Air Ticket Booking",
+    "description": "Air Ticket Booking service provide hassle-free flight reservations for domestic and international travel. Whether you need budget-friendly flights, luxury air travel, or customized itineraries, booking platforms ensure a seamless experience with real-time fare comparisons and instant confirmations. Book air tickets effortlessly with competitive prices, flexible options, and seamless service for domestic and international flights worldwide",
+    "details": {
+      "keyBenefits": [
+        {
+          "feature": "Instant Booking & E-Tickets",
+          "description": "Get your tickets confirmed within seconds with digital delivery."
+        },
+        {
+          "feature": "Best Price Comparisons",
+          "description": "Access multiple airlines and travel deals for cost-effective choices."
+        },
+        {
+          "feature": "Flexible Travel Options",
+          "description": "Choose from economy, business, and first-class seats based on your needs."
+        },
+        {
+          "feature": "24/7 Customer Support",
+          "description": "Assistance available round the clock for booking modifications and cancellations."
+        },
+        {
+          "feature": "Secure & Easy Payments",
+          "description": "Pay via credit/debit cards, UPI, digital wallets, and net banking securely."
+        },
+        {
+          "feature": "Airport Transfers & Add-ons",
+          "description": "Book extra luggage, meal preferences, and priority boarding in advance."
+        },
+        {
+          "feature": "Refund & Reschedule Assistance",
+          "description": "Get easy refunds and quick rescheduling options for flight changes."
+        }
+      ]
+    },
+    "rating": 5
+  },
+  {
+    "id": 6,
+    "image": "/images/bus.jpg",
+    "title": "Bus Booking",
+    "description": "Book bus tickets easily with multiple operators, affordable fares, comfortable seating options, and seamless service for hassle-free journeys.Modern bus booking services offer luxury coaches, sleeper buses, semi-sleeper options, AC/non-AC buses, and even premium travel coaches, ensuring that travelers have a variety of options to fit their budget and preferences.",
+    "details": {
+      "keyBenefits": [
+        {
+          "feature": "Instant Online Booking",
+          "description": "Book tickets through websites, mobile apps, or pre-booking counters with instant confirmation."
+        },
+        {
+          "feature": "Multiple Seating Options",
+          "description": "Choose from sleeper, semi-sleeper, AC, non-AC, reclining seats, and luxury coaches."
+        },
+        {
+          "feature": "Affordable & Cost-Effective",
+          "description": "Get access to budget-friendly fares, seasonal discounts, and loyalty rewards."
+        },
+        {
+          "feature": "Real-Time Seat Selection",
+          "description": "Pick your preferred window or aisle seat while booking for enhanced travel comfort."
+        },
+        {
+          "feature": "Live Bus Tracking & ETA Updates",
+          "description": "Monitor the bus location and estimated arrival time (ETA) for better planning."
+        },
+        {
+          "feature": "24/7 Customer Support",
+          "description": "Dedicated support for booking assistance, ticket modifications, and cancellations."
+        },
+        {
+          "feature": "Flexible Payment Options",
+          "description": "Pay via credit/debit cards, UPI, digital wallets, net banking, or cash at ticket counters."
+        },
+        {
+          "feature": "Reliable & Verified Operators",
+          "description": "Choose from trusted bus operators with licensed drivers and safety-certified vehicles."
+        },
+        {
+          "feature": "Luggage Allowance & Add-ons",
+          "description": "Check luggage policies and add extra baggage, in-bus meals, blankets, and travel insurance."
+        },
+        {
+          "feature": "Eco-Friendly Bus Travel",
+          "description": "Reduce carbon footprint by choosing sustainable, fuel-efficient bus services over flights or personal vehicles."
+        },
+        {
+          "feature": "Women & Senior Citizen Friendly Service",
+          "description": "Many operators provide special seats for women, elderly passengers, and differently-abled travelers."
+        },
+        {
+          "feature": "Business & Corporate Travel",
+          "description": "Book premium buses for corporate tours, group travel, and conference visits with executive facilities."
+        }
+      ]
+    },
+    "rating": 5
+  },
+
+  {
+    "id": 7,
+    "image": "/images/immi.jpg",
+    "title": "Immigration Services",
+    "description": "Assisting individuals in navigating visa processes, residency applications, and legal formalities for seamless international relocation and settlement.Immigration consultancies also assist in visa appeals, legal formalities, job searches, and post-immigration support to help individuals integrate seamlessly into their new country.",
+    "details": {
+      "keyBenefits": [
+        {
+          "feature": "Visa Assistance",
+          "description": "Support for tourist, student, work, business, and dependent visas with expert guidance."
+        },
+        {
+          "feature": "Permanent Residency & Citizenship",
+          "description": "Assistance in applying for PR status and naturalization pathways for eligible individuals."
+        },
+        {
+          "feature": "Work Permits & Employment Visas",
+          "description": "Helping professionals secure legal work permits and employer-sponsored visas."
+        },
+        {
+          "feature": "Legal Documentation Support",
+          "description": "Guidance on affidavits, financial proof, sponsorship letters, and other paperwork."
+        },
+        {
+          "feature": "Study Abroad & Student Visas",
+          "description": "Facilitating university applications, scholarships, and student visa processing."
+        },
+        {
+          "feature": "Family & Spouse Sponsorship",
+          "description": "Helping spouses, children, and dependent family members reunite through sponsorship programs."
+        },
+        {
+          "feature": "Investor & Business Immigration",
+          "description": "Assistance with investor visas, entrepreneur programs, and business immigration pathways."
+        },
+        {
+          "feature": "Immigration Appeals & Legal Aid",
+          "description": "Support in case of visa refusals, appeals, or legal complications in immigration applications."
+        },
+        {
+          "feature": "Post-Immigration Support",
+          "description": "Assistance with housing, healthcare, language training, and job placements in the new country."
+        },
+        {
+          "feature": "Country-Specific Expertise",
+          "description": "Specialized guidance for USA, Canada, Australia, UK, Europe, UAE, and other destinations."
+        },
+        {
+          "feature": "Fast-Track Processing",
+          "description": "Help with expedited visa approvals and priority processing for urgent cases."
+        }
+      ]
+    },
+    "rating": 5
+  }
+]
