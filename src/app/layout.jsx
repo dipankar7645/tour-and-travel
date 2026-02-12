@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 
 //  Defining metadata for SEO (Title & Description)
 export const metadata = {
-  title: "Royal Tour and Travels", //  Sets the default page title
+  title: " Tour and Travels", //  Sets the default page title
   description: "Welcome to Taj Tour and Travels",
   icons: {
     icon: "/images/main-icon.png", // located in /public/favicon.ico
